@@ -143,6 +143,11 @@ function calculate() {
 }
 $("calc").addEventListener("submit", event => { event.preventDefault(); calculate(); });
 $("calc").elements.method.addEventListener("change", calculate);
+const labParams = new URLSearchParams(location.search);
+if (["c", "wet", "dry"].every(key => labParams.has(key))) {
+  for (const key of ["c", "wet", "dry"]) $("calc").elements[key].value = labParams.get(key);
+  $("calc").elements.method.value = "B";
+}
 calculate();
 let card = 0;
 function renderCard() {

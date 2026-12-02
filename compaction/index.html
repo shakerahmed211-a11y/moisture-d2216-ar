@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تحدّي الدمك المعدّل | ASTM D1557</title>
+<meta name="description" content="مختبر عربي ثلاثي الأبعاد لتعلّم اختبار بروكتور المعدّل وفق ASTM D1557">
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="game.css">
+<script type="module" src="game.js"></script>
+</head>
+<body>
+<header><div class="wrap top"><a class="brand" href="../">مختبر <span>الرطوبة</span></a><nav aria-label="التنقل"><a href="../#lab">حاسبة D2216</a><a href="#guide">مرجع الدمك</a></nav><bdi class="code">ASTM D1557-12(2021)</bdi></div></header>
+<main class="wrap">
+<section class="intro"><div class="eyebrow">مختبر ثلاثي الأبعاد</div><h1>تحدّي الدمك المعدّل</h1><p>جهّز خمس عينات برطوبات مختلفة. ادمكها وارسم المنحنى عشان تحدد الرطوبة المثلى وأقصى وزن حجمي جاف.</p><div class="actions"><button class="btn yellow" id="training">ابدأ التدريب</button><button class="btn outline" id="challenge">ابدأ التحدّي</button></div></section>
+<section id="game" aria-label="محاكاة الدمك">
+<div id="status" class="game-status panel" aria-live="polite"></div>
+<div class="studio">
+<div class="viewport panel"><div id="scene" aria-label="مشهد تفاعلي لمختبر الدمك"></div><div class="viewbar"><span id="viewLabel">اسحب لتدوير المشهد</span><div><button id="orbit" class="btn soft">لف المشهد</button> <button id="overhead" class="btn soft">من أعلى</button></div></div></div>
+<article class="panel pad station" id="station"></article>
+</div>
+<div id="records" class="panel pad" hidden></div>
+</section>
+<section id="guide"><h2>مرجع الدمك السريع</h2>
+<details class="panel pad" open><summary>اختيار الطريقة والقالب · البنود 1.2–1.4</summary><p>اتبع الطريقة المحددة في مواصفة المادة. عند غيابها، استخدم التدرّج الحبيبي. الحدود في الجدول تخص الكتلة المحتجزة على المنخل، والجزء المستخدم في الاختبار هو المار منه.</p>
+<div class="table-scroll"><table><thead><tr><th>الطريقة</th><th>المنخل</th><th>المحتجز</th><th>قطر القالب</th><th>الضربات لكل طبقة</th></tr></thead><tbody>
+<tr><th>A</th><td>4.75 مم</td><td>≤ 25%</td><td>101.6 مم</td><td>25</td></tr><tr><th>B</th><td>9.5 مم</td><td>≤ 25%</td><td>101.6 مم</td><td>25</td></tr><tr><th>C</th><td>19 مم</td><td>≤ 30%</td><td>152.4 مم</td><td>56</td></tr></tbody></table></div><p>جميع الطرق خمس طبقات. إذا زاد المحتجز على منخل 19 مم على 30%، فالمادة خارج المجال. عند استبعاد جزء خشن يزيد على 5% بالكتلة، راجع تصحيحات D4718/D4718M. عند وجود 5–25% على منخل A، يذكر البند 1.3.1.5 عدم وجود ميزة لاستخدام A في هذه الحالة.</p></details>
+<details class="panel pad"><summary>التجهيز والدمك · البند 10 والجدول 2</summary><p>حضّر عينات منفصلة من الجزء المار. ابدأ بنقطة قرب القمة المتوقعة، ووفّر نقطتين على كل جانب لرسم منحنى واضح. فرق الرطوبة عادةً نحو نقطتين مئويتين. تجنّب إعادة استعمال تربة دُمكت من قبل.</p><p>زمن الانتظار بعد الترطيب حسب التصنيف: GW وGP وSW وSP بلا حد مطلوب، GM وSM ثلاث ساعات، وبقية الترب 16 ساعة على الأقل. ثبّت القالب والطوق على قاعدة صلبة. وزن المطرقة 44.48 نيوتن وارتفاع سقوطها 457.2 مم، وجهد الدمك المعدّل نحو 2700 كيلو نيوتن·متر/م³.</p><p>سوِّ كل طبقة قبل الدمك وادمكها دكًا خفيفًا مبدئيًا. وزّع الضربات وفق شكل المواصفة. حافظ على دليل المطرقة اليدوية في حدود 5° من الرأسي وبمعدل يقارب 25 ضربة في الدقيقة. أزل التربة غير المدموكة على الحواف بعد كل من الطبقات الأربع الأولى. يجب أن تتجاوز الطبقة الخامسة حافة القالب قليلًا بنحو 6 مم كحد أقصى. بعد الدمك فكّ الطوق وسوِّ السطح ثم زن القالب والتربة. خذ عينة رطوبة تمثل الطبقات الخمس وفق D2216.</p></details>
+<details class="panel pad"><summary>الحساب والمنحنى والتقرير · البنود 11–12</summary><p>الكثافة الرطبة = (كتلة القالب مع التربة − كتلة القالب) ÷ حجم القالب. الكثافة الجافة = الكثافة الرطبة ÷ (1 + w)، حيث w كسر عشري. لتحويل الكثافة الجافة من غ/سم³ إلى وزن حجمي جاف بالكيلو نيوتن/م³، اضرب في 9.8066.</p><p>ارسم منحنى الدمك الناعم مع منحنى التشبّع 100% باستخدام الثقل النوعي للحبيبات، واقرأ الرطوبة المثلى لأقرب 0.1% والوزن الحجمي الجاف الأقصى لأقرب 0.1 رطل/قدم³ (0.02 كيلو نيوتن/م³). دوّن تعريف المادة وتصنيفها والطريقة وطريقة التحضير وقيم القمة وأي تصحيحات للجزء الخشن.</p></details>
+<p class="source">بيانات اللعبة افتراضية. مناطق الضرب وساعات الانتظار ممثلة للتدريب، ويُرجع في التطبيق الفعلي إلى أشكال المواصفة وإجراءاتها. <a href="https://doi.org/10.1520/D1557-12R21">مرجع ASTM الرسمي</a></p>
+</section>
+</main>
+<footer><div class="wrap"><a href="../">العودة إلى اختبار الرطوبة ASTM D2216</a></div></footer>
+</body></html>
